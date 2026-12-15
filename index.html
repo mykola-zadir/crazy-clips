@@ -30,16 +30,13 @@
   </header>
   <h1>Crazy Clips</h1>
   <p class="muted">
-    Crazy Clips is a video automation platform for gaming content creators. Creators authenticate with their TikTok account and the platform automatically generates short vertical clips from long-form gaming videos — complete with subtitles and captions — then either saves them as drafts to the creator's TikTok Inbox or posts them directly to the creator's profile, according to the settings the creator chooses.
+    Crazy Clips is a tool for gaming content creators. Creators connect their TikTok account in the web app, view their profile, account stats and video performance, then upload a clip and either post it directly to their own profile or save it as a draft in their TikTok Inbox. An optional desktop tool can generate short vertical clips with subtitles and captions from long-form gaming videos.
   </p>
 
-  <div class="cta-box">
-    <b>Want early access?</b><br/>
-    <span class="muted small">Crazy Clips is currently in closed early access. To request an invitation, email us and we'll add you to the waitlist.</span><br/>
-    <a class="cta-btn" href="mailto:7nickyeet7z@gmail.com?subject=Crazy%20Clips%20early%20access">Request an Invite →</a>
-  </div>
+  <div class="cta-box"><b>Use Crazy Clips in your browser</b><br/><span class="muted small">Connect your TikTok account to see your profile, account stats and clip performance, and to post clips to your own account.</span><br/><a class="cta-btn" href="https://app.crazyclips.net/">Open Crazy Clips →</a></div>
 
   <nav class="nav" aria-label="Legal and page navigation">
+    <a href="https://app.crazyclips.net/">Open the dashboard</a>
     <a href="#overview">Overview</a>
     <a href="#products">TikTok API Products & Scopes</a>
     <a href="#data">Data Handling</a>
@@ -52,9 +49,10 @@
     <h2>What Crazy Clips does</h2>
     <ul>
       <li>Creators connect their TikTok account via OAuth to get started.</li>
-      <li>The platform processes long-form gaming videos to generate short vertical clips.</li>
-      <li>Creates subtitles and a suggested caption for each clip.</li>
-      <li>Sends each clip to TikTok using the Content Posting API — either as a <b>draft</b> in the creator's Inbox, or as a <b>direct post</b> to their profile.</li>
+      <li>The web dashboard at app.crazyclips.net shows the creator's profile, account stats and the performance of their public videos, and lets them post a clip directly or send it to their TikTok inbox as a draft.</li>
+      <li>The creator uploads a clip in the web app and enters a caption.</li>
+      <li>Crazy Clips sends the clip to TikTok using the Content Posting API — either as a <b>draft</b> in the creator's Inbox, or as a <b>direct post</b> to their profile.</li>
+      <li>An optional desktop tool (run on the creator's own computer) can generate clips, subtitles and captions beforehand.</li>
       <li>The creator chooses the posting mode, caption, privacy level, and interaction settings before anything is sent.</li>
     </ul>
   </div>
@@ -79,20 +77,20 @@
     </ul>
 
     <p class="muted small">
-      Creators choose between "Save as Draft" (video.upload) and "Direct Post" (video.publish), along with the caption, privacy level, and interaction settings, before any clip is submitted. Crazy Clips only ever posts to the creator's own authenticated account, and posting can be paused at any time.
+      Creators choose between "Save as Draft" (video.upload) and "Direct Post" (video.publish), along with the caption, privacy level, and interaction settings, before any clip is submitted. Crazy Clips only ever posts to the creator's own authenticated account, and each upload is submitted manually by the creator.
     </p>
   </div>
 
   <div id="data" class="box">
     <h2>Data handling</h2>
     <ul>
-      <li><b>Authentication tokens</b> are stored locally on the creator's device and never shared.</li>
-      <li><b>Video processing</b> (clip creation, subtitles, captions) happens locally on the creator's machine.</li>
-      <li><b>Uploads</b> send the final clip files to the creator's own TikTok account via the TikTok API.</li>
-      <li>After successful upload, processed files may be archived locally.</li>
+      <li><b>Web dashboard (app.crazyclips.net):</b> your TikTok access token is kept only in a secure, HttpOnly session cookie for the current browser session. It is not stored in a database. <i>Disconnect</i> ends the session (the token stays valid at TikTok until it expires or you revoke it), and you can revoke access at any time in TikTok's Settings → Security → Manage app permissions.</li>
+      <li><b>Profile, stats and video metrics</b> are fetched from TikTok when you open the dashboard and shown only to you; the web dashboard does not store them.</li>
+      <li><b>Uploads:</b> the clip you choose is sent from our server directly to your own TikTok account through the TikTok API and is not kept afterwards.</li>
+      <li><b>Desktop clip generator (optional):</b> clip creation, subtitles and captions run on the creator's own computer; its tokens and logs stay on that computer.</li>
     </ul>
     <p class="muted small">
-      Crazy Clips does not sell or share user data with any third parties.
+      Crazy Clips does not sell user data or share it with third parties other than TikTok and our hosting provider (Render).
     </p>
   </div>
 
@@ -114,6 +112,6 @@
     <p>Email: <b>7nickyeet7z@gmail.com</b></p>
   </div>
 
-  <p class="muted">Last updated: 2026-08-31</p>
+  <p class="muted">Last updated: 2026-12-15</p>
 </body>
 </html>

@@ -21,7 +21,7 @@
     <span style="font-size:22px;font-weight:700;letter-spacing:-0.3px">Crazy Clips</span>
   </header>
   <h1>Privacy Policy</h1>
-  <p class="muted">Effective date: 2026-02-02 &nbsp;|&nbsp; <a href="/">← Back to Crazy Clips</a></p>
+  <p class="muted">Effective date: 2026-12-15 &nbsp;|&nbsp; <a href="/">← Back to Crazy Clips</a></p>
   <hr />
 
   <h2>1. Who we are</h2>
@@ -29,13 +29,13 @@
 
   <h2>2. Information we collect</h2>
   <ul class="small">
-    <li><b>TikTok authorization tokens</b> (access token, refresh token, open ID, expiry) — stored locally on the creator's machine only.</li>
+    <li><b>TikTok authorization tokens</b> (access token, open ID, granted scopes, expiry). The web dashboard keeps them only in a signed, HttpOnly session cookie for your browser session (the cookie also holds your open ID and recent publish IDs) and never stores them in a database; the desktop clip generator stores its tokens on your own computer.</li>
     <li><b>Basic profile info</b> (open ID, display name, avatar) — obtained via <code>user.info.basic</code> to confirm the authenticated account.</li>
     <li><b>Extended profile info</b> (bio, verified status, profile link) — obtained via <code>user.info.profile</code> to display in the creator's dashboard.</li>
     <li><b>Account statistics</b> (follower count, following count, total likes, video count) — obtained via <code>user.info.stats</code> to display in the creator's dashboard.</li>
-    <li><b>Video performance metrics</b> (video ID, title, cover image, create time, duration, view count, like count, comment count, share count) — obtained via <code>video.list</code> for the creator's own posted videos, to display per-clip analytics in the dashboard.</li>
+    <li><b>Video performance metrics</b> (video ID, title, cover image, create time, duration, view count, like count, comment count, share count) — obtained via <code>video.list</code> for the creator's own posted videos, to display per-clip analytics in the dashboard. Shown in the dashboard and not stored by the web dashboard; the desktop clip generator may keep a local copy on your computer to rank clips.</li>
     <li><b>Publish status identifiers</b> (<code>publish_id</code>) — returned by the Content Posting API and used to track the status of an upload.</li>
-    <li><b>Local processing files</b> — clips, subtitles, captions, and logs created during video processing.</li>
+    <li><b>Local processing files</b> — clips, subtitles, captions, and logs created during video processing (desktop clip generator only).</li>
   </ul>
 
   <h2>3. How we use information</h2>
@@ -48,21 +48,21 @@
   </ul>
 
   <h2>4. Data sharing</h2>
-  <p class="small">Crazy Clips does not sell or share personal information with any third parties, and does not store data on external servers. Uploaded media is transmitted only to TikTok, solely to place the clip into the creator's own account.</p>
+  <p class="small">Crazy Clips does not sell personal information or share it with third parties other than TikTok and our hosting provider. The web dashboard runs on our hosting provider (Render), which processes requests on our behalf; we keep no database of TikTok data. Uploaded media is sent only to TikTok, to place the clip in the creator's own account.</p>
 
   <h2>5. Storage and security</h2>
-  <p class="small">All tokens and logs are stored locally on the creator's device. The creator is responsible for device security and access control. No data is stored on external servers by Crazy Clips.</p>
+  <p class="small">Web dashboard: all traffic uses HTTPS; the session cookie is HttpOnly and Secure and ends with your browser session or when the token expires. Desktop clip generator: tokens and logs stay on the creator's own device, and the creator is responsible for that device's security.</p>
 
   <h2>6. Data retention</h2>
-  <p class="small">Processed videos and logs remain on the creator's device until archived or deleted by the creator. Authorization tokens are stored until the creator revokes access or deletes the local configuration.</p>
+  <p class="small">Web dashboard: nothing is kept after you disconnect or your session ends. Desktop clip generator: processed videos, logs and tokens stay on the creator's device until the creator deletes them.</p>
 
   <h2>7. Your rights</h2>
-  <p class="small">Creators can revoke Crazy Clips' access to their TikTok account at any time via TikTok's app settings under "Manage app permissions".</p>
+  <p class="small">Click Disconnect in the dashboard to end your session and clear the cookie. The token remains valid at TikTok until it expires, so you can revoke access at any time in TikTok's Settings → Security → Manage app permissions.</p>
 
   <h2>8. Contact</h2>
   <p class="small">For questions about this Privacy Policy, contact: <b>7nickyeet7z@gmail.com</b></p>
 
   <hr />
-  <p class="muted" style="font-size:12px">Last updated: 2026-08-31 &nbsp;|&nbsp; <a href="/terms-of-service/">Terms of Service</a></p>
+  <p class="muted" style="font-size:12px">Last updated: 2026-12-15 &nbsp;|&nbsp; <a href="/terms-of-service/">Terms of Service</a></p>
 </body>
 </html>
